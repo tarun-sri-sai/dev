@@ -6,6 +6,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         curl \
         dnsutils \
         ca-certificates \
+        git-delta \
     && rm -rf /var/lib/apt/lists/*
 
 COPY docker-entrypoint /usr/local/bin/
