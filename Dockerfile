@@ -7,6 +7,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         dnsutils \
         ca-certificates \
         git-delta \
+        git-lfs \
+        openssh-client \
     && rm -rf /var/lib/apt/lists/*
 
 COPY docker-entrypoint /usr/local/bin/
