@@ -3,8 +3,6 @@ FROM docker.io/library/debian:trixie
 RUN apt-get update && apt-get install -y --no-install-recommends \
         neovim \
         git \
-        curl \
-        dnsutils \
         ca-certificates \
         git-delta \
         git-lfs \

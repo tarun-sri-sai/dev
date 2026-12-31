@@ -1,3 +1,3 @@
 # Dev
 
-This repository contains the Dockerfile for `tarunsrisai/dev` image used for debugging and development.
+This repository contains the container config files for `tarun-sri-sai/dev` images used for debugging and development.

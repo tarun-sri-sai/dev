@@ -14,9 +14,15 @@ permissions:
   packages: write
 
 jobs:
-  publish:
+  git:
     if: github.ref_name == 'main'
     uses: tarun-sri-sai/workflows/.github/workflows/publish.yml@main
     with:
-      context: .
-      tag: latest
+      context: git
+      tag: git-latest
+  network:
+    if: github.ref_name == 'main'
+    uses: tarun-sri-sai/workflows/.github/workflows/publish.yml@main
+    with:
+      context: network
+      tag: network-latest
